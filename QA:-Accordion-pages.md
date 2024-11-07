@@ -15,5 +15,7 @@ Issue: https://github.com/aemsites/learninga-z/issues/225
 3. one-off colorful style just for products (can be hardcoded per https://adobe-dx-support.slack.com/archives/C05BRF2E1F1/p1728507275024899 )
 - https://www.learninga-z.com/site/resources/professional-development/virtual-professional-learning
 
+This one has columns inside https://www.learninga-z.com/site/resources/breakroom-blog/spring-2024-star-donation-challenge-results
+
 ### Library page
 https://main--learninga-z--aemsites.hlx.page/tools/sidekick/library/blocks/accordion
