@@ -10,6 +10,9 @@ If you were using Sidekick 6 and downloaded 7, you may need to go to a .page url
 ## Templates + page theme
 At the most basic level, when a "template" or "theme" value is added to a page metadata table, it will add that value as a class on the BODY tag. Styles or scripting can be applied based on these body classes. Themes are defined in the styles.css with variables, which point to the required color/config based on the value. 
 
+## Page metadata + indexes
+Different templates can have different metadata, we've created Library items for each, with the usual page metadata. At a basic level, any key-value pairs entered in the page metadata will simply show in the HEAD. When we need to collect values in order to do something with it, it needs to be indexed. For example, we collect "author" from the blog-article page metadata to use for filtering articles later. We don't use the "date" field for anything, it just sits in the HEAD for search engine use mainly.
+
 Page template values will their load specific styles and scripts. First, the name is added to the valid list in scripts.js, and then a new directory in the code under /templates/ is created and must have a CSS and a JS file (similar to how blocks are created).
 
 We also have 3 "template" values that can be applied to hide parts of the header nav (typically used on lp1/lp2 pages):
@@ -17,3 +20,9 @@ We also have 3 "template" values that can be applied to hide parts of the header
 `no-nav` (hides only the nav)
 `no-breadcrumb` (hides only the breadcrumb).
 Example: https://www.learninga-z.com/site/lp1/free-trials-2024
+
+## Redirect sheet
+Individual links "before" and "after" only. Query parameters are ignored, and regex can't be used. Those redirects need to be handled at the CDN.
+
+
+
