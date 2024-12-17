@@ -7,3 +7,13 @@ However, directories can exist in both. For example, there is a /icons folder in
 publish, unpublish, and see plugins for the Block Library, Tagger (both seen when editing documents) and the Accessibility tool (seen only on .page URLs).
 If you were using Sidekick 6 and downloaded 7, you may need to go to a .page url and "Add this project" from right-clicking on the icon to get all the features.
 
+## Templates + page theme
+At the most basic level, when a "template" or "theme" value is added to a page metadata table, it will add that value as a class on the BODY tag. Styles or scripting can be applied based on these body classes. Themes are defined in the styles.css with variables, which point to the required color/config based on the value. 
+
+Page template values will their load specific styles and scripts. First, the name is added to the valid list in scripts.js, and then a new directory in the code under /templates/ is created and must have a CSS and a JS file (similar to how blocks are created).
+
+We also have 3 "template" values that can be applied to hide parts of the header nav (typically used on lp1/lp2 pages):
+`no-header` (hides header, nav, and breadcrumb)
+`no-nav` (hides only the nav)
+`no-breadcrumb` (hides only the breadcrumb).
+Example: https://www.learninga-z.com/site/lp1/free-trials-2024
