@@ -21,8 +21,10 @@ We also have 3 "template" values that can be applied to hide parts of the header
 `no-breadcrumb` (hides only the breadcrumb).
 Example: https://www.learninga-z.com/site/lp1/free-trials-2024
 
+To bulk-apply certain metadata to all pages under a directory, use the "metadata" sheet. You'll see that all pages under /breakroom-blog have "blog-article" for template defined.
+
 ## Redirect sheet
-Individual links "before" and "after" only. Query parameters are ignored, and regex can't be used. Those redirects need to be handled at the CDN.
+Individual links "before" and "after" only can be added to the "redirects" sheet. Query parameters are ignored, and regex can't be used. Those redirects need to be handled at the CDN.
 
 
 
