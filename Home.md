@@ -1,5 +1,7 @@
-Welcome to the learninga-z wiki!
+## Files and code
+Gdrive is your file system, where documents are converted to markdown files. The code being applied to them is in github. Combined, you get rendered HTML.
 
-I like to use this space as a place to list blocks/templates or other features, along with examples from the live site so we can easily compare when it comes to QA time and finding any edge cases.
+However, directories can exist in both. For example, there is a /icons folder in Gdrive and in Github, both accessible from your domain. We try to keep icons that you don't change much in the codebase directory.
 
-However, this can hold anything you like.
+## Sidekick
+publish, unpublish, and see plugins for the Block Library and Tagger.
